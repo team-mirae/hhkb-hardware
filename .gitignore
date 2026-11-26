@@ -1,0 +1,5 @@
+# Raw, unedited photos: large, and may show serial numbers or other private details
+images-raw/
+
+# macOS
+.DS_Store
