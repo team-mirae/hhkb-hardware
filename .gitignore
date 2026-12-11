@@ -3,3 +3,6 @@ images-raw/
 
 # macOS
 .DS_Store
+
+# Memory dumps: may contain Bluetooth pairing keys and other per-unit secrets
+dumps-raw/

@@ -7,6 +7,7 @@ In-depth hardware breakdowns of various Happy Hacking Keyboard (HHKB) models.
 | Slug | Model |
 | --- | --- |
 | `hhkb-professional-hybrid-type-s-jis` | HHKB Professional HYBRID Type-S (JIS layout) |
+| `hhkb-studio-jis` | HHKB Studio (JIS layout) |
 
 ## License
 
